@@ -1,0 +1,6 @@
+{
+  "name": "HoopsEdge",
+  "description": "NBA quantitative slate picks, win probabilities, prop edge analyzer, and AI matchup analyst.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
